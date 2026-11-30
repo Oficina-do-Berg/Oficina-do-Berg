@@ -14,15 +14,17 @@
 <br/>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-tab-ports-dark.svg"><img src="./assets/coss-tab-ports-light.svg" width="96%" align="top" alt="Ports — Native desktop ports &amp; HD remasters"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-btn-ports-dark.svg"><img src="./assets/coss-btn-ports-light.svg" height="34" align="absmiddle" alt="Ports"></picture></summary>
 <br/>
 
 <a href="https://github.com/Oficina-do-Berg/little-big-city-port-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-card-lbc-v2-dark.svg"><img src="./assets/coss-card-lbc-v2-light.svg" width="100%" alt="Little Big City — Native PC Port"></picture></a>
 
 </details>
 
+<br/>
+
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-tab-tools-dark.svg"><img src="./assets/coss-tab-tools-light.svg" width="96%" align="top" alt="Tools — Automation, CLI &amp; self-hosted utilities"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-btn-tools-dark.svg"><img src="./assets/coss-btn-tools-light.svg" height="34" align="absmiddle" alt="Tools"></picture></summary>
 <br/>
 
 <a href="https://github.com/Oficina-do-Berg/CodeOpenFreedom"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-card-cof-dark.svg"><img src="./assets/coss-card-cof-light.svg" width="49%" alt="CodeOpenFreedom"></picture></a>&nbsp;<a href="https://github.com/Oficina-do-Berg/GP-EndlessPix"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-card-epix-dark.svg"><img src="./assets/coss-card-epix-light.svg" width="49%" alt="GP-EndlessPix"></picture></a>
