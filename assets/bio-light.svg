@@ -1,124 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 96" width="780" height="96" role="img" aria-label="I write code so I don't have to click the same button twice.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 74" width="680" height="74" role="img" aria-label="I write code so I don't have to click the same button twice.">
   <defs>
-    <radialGradient id="ambient" cx="50%" cy="46%" r="48%">
-      <stop offset="0%" stop-color="#00B4D8" stop-opacity="0.09"/>
-      <stop offset="68%" stop-color="#0EA5E9" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#CBD5E1" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.95"/>
-      <stop offset="80%" stop-color="#CBD5E1" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0"/>
+    <clipPath id="mask"><rect x="0" y="6" width="680" height="44"/></clipPath>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D8DEE4" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#D8DEE4" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#D8DEE4" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D8DEE4" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="glint" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0891B2" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0891B2" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#0891B2" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="textMask">
-      <rect x="20" y="12" width="740" height="46"/>
-    </clipPath>
-    <clipPath id="lineClip">
-      <rect x="150" y="76" width="480" height="2" rx="1"/>
-    </clipPath>
     <style>
-      .phrase {
-        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, system-ui, sans-serif;
-        font-size: 20.5px;
-        font-weight: 500;
-        letter-spacing: -0.018em;
+      .quote {
+        font-family: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+        font-style: italic;
+        font-size: 23px;
+        font-weight: 400;
+        letter-spacing: -0.012em;
         fill: #0F172A;
       }
-      .phrase-muted {
-        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, system-ui, sans-serif;
-        font-size: 20.5px;
-        font-weight: 500;
-        letter-spacing: -0.018em;
-        fill: #334155;
-      }
-      .accent-dot {
-        fill: #0891B2;
-      }
-      .line-1 {
+      .lead {
         opacity: 0;
-        animation: cycle1 10s infinite;
+        animation: rise 540ms cubic-bezier(0.23, 1, 0.32, 1) 40ms forwards;
       }
-      .line-2 {
+      .line {
         opacity: 0;
-        animation: cycle2 10s infinite;
+        transform-origin: 340px 62px;
+        animation: draw 480ms cubic-bezier(0.23, 1, 0.32, 1) 120ms forwards;
       }
-      .sweep {
-        animation: glide 5s cubic-bezier(0.45, 0, 0.55, 1) 400ms infinite;
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(10px); }
+        to   { opacity: 1; transform: translateY(0); }
       }
-      @keyframes cycle1 {
-        0% {
-          opacity: 0;
-          transform: translateY(14px);
-          animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
-        }
-        7% {
-          opacity: 1;
-          transform: translateY(0px);
-        }
-        43% {
-          opacity: 1;
-          transform: translateY(0px);
-          animation-timing-function: cubic-bezier(0.4, 0, 1, 1);
-        }
-        49%, 100% {
-          opacity: 0;
-          transform: translateY(-10px);
-        }
-      }
-      @keyframes cycle2 {
-        0%, 50% {
-          opacity: 0;
-          transform: translateY(14px);
-          animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
-        }
-        57% {
-          opacity: 1;
-          transform: translateY(0px);
-        }
-        93% {
-          opacity: 1;
-          transform: translateY(0px);
-          animation-timing-function: cubic-bezier(0.4, 0, 1, 1);
-        }
-        99%, 100% {
-          opacity: 0;
-          transform: translateY(-10px);
-        }
-      }
-      @keyframes glide {
-        0%   { transform: translateX(-180px); opacity: 0; }
-        16%  { opacity: 1; }
-        62%  { transform: translateX(520px); opacity: 0; }
-        100% { transform: translateX(520px); opacity: 0; }
+      @keyframes draw {
+        from { opacity: 0; transform: scaleX(0.25); }
+        to   { opacity: 1; transform: scaleX(1); }
       }
       @media (prefers-reduced-motion: reduce) {
-        .line-1 { opacity: 1; animation: none; transform: none; }
-        .line-2 { opacity: 0; animation: none; transform: none; }
-        .sweep  { opacity: 0; animation: none; }
+        .lead, .line { opacity: 1; animation: none; transform: none; }
       }
     </style>
   </defs>
-
-  <ellipse cx="390" cy="44" rx="300" ry="38" fill="url(#ambient)"/>
-
-  <g clip-path="url(#textMask)">
-    <g class="line-1">
-      <text x="390" y="43" text-anchor="middle" class="phrase">I write code so I don&apos;t have to click the same button twice<tspan class="accent-dot">.</tspan></text>
-    </g>
-    <g class="line-2">
-      <text x="390" y="43" text-anchor="middle" class="phrase-muted">Tools, experiments, and the occasional native game port<tspan class="accent-dot">.</tspan></text>
+  <g clip-path="url(#mask)">
+    <g class="lead">
+      <text x="340" y="36" text-anchor="middle" class="quote">I write code so I don&apos;t have to click the same button twice<tspan fill="#0891B2" font-style="normal">.</tspan></text>
     </g>
   </g>
-
-  <rect x="150" y="76" width="480" height="1.2" rx="0.6" fill="url(#lineBase)"/>
-  <g clip-path="url(#lineClip)">
-    <rect x="150" y="76" width="140" height="1.6" rx="0.8" fill="url(#glint)" class="sweep"/>
-  </g>
+  <rect x="170" y="61.5" width="340" height="1" fill="url(#rule)" class="line"/>
 </svg>
