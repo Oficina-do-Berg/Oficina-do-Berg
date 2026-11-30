@@ -13,16 +13,16 @@
 
 <br/>
 
-<details open>
-<summary><code>PORTS</code> &nbsp;&middot;&nbsp; <code>01</code></summary>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tab-ports-dark.svg"><img src="./assets/tab-ports-light.svg" width="96%" align="top" alt="Ports — Native desktop ports &amp; HD remasters"></picture></summary>
 <br/>
 
 <a href="https://github.com/Oficina-do-Berg/little-big-city-port-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-lbc-dark.svg"><img src="./assets/card-lbc-light.svg" width="100%" alt="Little Big City — Native PC Port"></picture></a>
 
 </details>
 
-<details open>
-<summary><code>TOOLS</code> &nbsp;&middot;&nbsp; <code>02</code></summary>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tab-tools-dark.svg"><img src="./assets/tab-tools-light.svg" width="96%" align="top" alt="Tools — Automation, CLI &amp; self-hosted utilities"></picture></summary>
 <br/>
 
 <a href="https://github.com/Oficina-do-Berg/CodeOpenFreedom"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-cof-dark.svg"><img src="./assets/card-cof-light.svg" width="49%" alt="CodeOpenFreedom"></picture></a>&nbsp;<a href="https://github.com/Oficina-do-Berg/GP-EndlessPix"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-epix-dark.svg"><img src="./assets/card-epix-light.svg" width="49%" alt="GP-EndlessPix"></picture></a>
