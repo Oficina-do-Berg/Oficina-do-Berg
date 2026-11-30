@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 86" width="680" height="86" role="img" aria-label="Little Big City — Native PC Port">
   <rect x="0.75" y="0.75" width="678.5" height="84.5" rx="10" fill="#11161D" stroke="#21262D" stroke-width="1"/>
-  <text x="22" y="34" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#6E7681">01</text>
-  <text x="48" y="35" font-family="'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="19" font-weight="600" letter-spacing="-0.01em" fill="#F0F6FC">Little Big City</text>
-  <text x="634" y="34" text-anchor="end" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="0.08em" fill="#6E7681">NATIVE PC PORT</text>
-  <text x="658" y="35" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#00D4C8">&#x2197;</text>
-  <text x="48" y="61" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="13" fill="#8B949E">Native desktop port &amp; GPU xBR HD remaster — true widescreen, up to 240 FPS, 1-click BYO-APK.</text>
+  <text x="22" y="34" font-family="-apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;Segoe UI&quot;, Inter, system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#6E7681">01</text>
+  <text x="48" y="35" font-family="-apple-system, BlinkMacSystemFont, &quot;SF Pro Display&quot;, &quot;Segoe UI&quot;, Inter, system-ui, sans-serif" font-size="17.5" font-weight="600" letter-spacing="-0.02em" fill="#F1F5F9">Little Big City</text>
+  <text x="634" y="34" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;Segoe UI&quot;, Inter, system-ui, sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.06em" fill="#6E7681">NATIVE PC PORT</text>
+  <text x="658" y="35" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &quot;SF Pro Display&quot;, &quot;Segoe UI&quot;, Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#00D4C8">&#x2197;</text>
+  <text x="48" y="61" font-family="-apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;Segoe UI&quot;, Inter, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="-0.005em" fill="#8B949E">Native desktop port &amp; GPU xBR HD remaster — true widescreen, up to 240 FPS, 1-click BYO-APK.</text>
 </svg>
