@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 96" width="780" height="96" role="img" aria-label="I write code so I don't have to click the same button twice.">
+  <defs>
+    <radialGradient id="ambient" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#00D4C8" stop-opacity="0.12"/>
+      <stop offset="68%" stop-color="#38BDF8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30363D" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#30363D" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#484F58" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#30363D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4C8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D4C8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00D4C8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="textMask">
+      <rect x="20" y="12" width="740" height="46"/>
+    </clipPath>
+    <clipPath id="lineClip">
+      <rect x="150" y="76" width="480" height="2" rx="1"/>
+    </clipPath>
+    <style>
+      .phrase {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, system-ui, sans-serif;
+        font-size: 20.5px;
+        font-weight: 500;
+        letter-spacing: -0.018em;
+        fill: #F1F5F9;
+      }
+      .phrase-muted {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, system-ui, sans-serif;
+        font-size: 20.5px;
+        font-weight: 500;
+        letter-spacing: -0.018em;
+        fill: #CBD5E1;
+      }
+      .accent-dot {
+        fill: #00D4C8;
+      }
+      .line-1 {
+        opacity: 0;
+        animation: cycle1 10s infinite;
+      }
+      .line-2 {
+        opacity: 0;
+        animation: cycle2 10s infinite;
+      }
+      .sweep {
+        animation: glide 5s cubic-bezier(0.45, 0, 0.55, 1) 400ms infinite;
+      }
+      @keyframes cycle1 {
+        0% {
+          opacity: 0;
+          transform: translateY(14px);
+          animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        7% {
+          opacity: 1;
+          transform: translateY(0px);
+        }
+        43% {
+          opacity: 1;
+          transform: translateY(0px);
+          animation-timing-function: cubic-bezier(0.4, 0, 1, 1);
+        }
+        49%, 100% {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+      }
+      @keyframes cycle2 {
+        0%, 50% {
+          opacity: 0;
+          transform: translateY(14px);
+          animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        57% {
+          opacity: 1;
+          transform: translateY(0px);
+        }
+        93% {
+          opacity: 1;
+          transform: translateY(0px);
+          animation-timing-function: cubic-bezier(0.4, 0, 1, 1);
+        }
+        99%, 100% {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+      }
+      @keyframes glide {
+        0%   { transform: translateX(-180px); opacity: 0; }
+        16%  { opacity: 1; }
+        62%  { transform: translateX(520px); opacity: 0; }
+        100% { transform: translateX(520px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .line-1 { opacity: 1; animation: none; transform: none; }
+        .line-2 { opacity: 0; animation: none; transform: none; }
+        .sweep  { opacity: 0; animation: none; }
+      }
+    </style>
+  </defs>
+
+  <ellipse cx="390" cy="44" rx="300" ry="38" fill="url(#ambient)"/>
+
+  <g clip-path="url(#textMask)">
+    <g class="line-1">
+      <text x="390" y="43" text-anchor="middle" class="phrase">I write code so I don&apos;t have to click the same button twice<tspan class="accent-dot">.</tspan></text>
+    </g>
+    <g class="line-2">
+      <text x="390" y="43" text-anchor="middle" class="phrase-muted">Tools, experiments, and the occasional native game port<tspan class="accent-dot">.</tspan></text>
+    </g>
+  </g>
+
+  <rect x="150" y="76" width="480" height="1.2" rx="0.6" fill="url(#lineBase)"/>
+  <g clip-path="url(#lineClip)">
+    <rect x="150" y="76" width="140" height="1.6" rx="0.8" fill="url(#glint)" class="sweep"/>
+  </g>
+</svg>
