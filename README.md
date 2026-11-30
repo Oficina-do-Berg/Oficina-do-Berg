@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:00b4d8&height=160&section=header&text=Berg&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Oficina%20do%20Berg&descAlignY=60&descSize=16&animation=fadeIn" alt="Oficina do Berg" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:00b4d8&height=160&section=header&text=Oficina%20do%20Berg&fontSize=44&fontColor=ffffff&fontAlignY=42&animation=fadeIn" alt="Oficina do Berg" />
 <a href="https://github.com/Oficina-do-Berg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1400&color=00D4C8&center=true&vCenter=true&width=720&lines=I+write+code+so+I+don't+have+to+click+the+same+button+twice.;Tools%2C+experiments%2C+and+the+occasional+native+game+port." alt="Typing SVG" />
 </a>
