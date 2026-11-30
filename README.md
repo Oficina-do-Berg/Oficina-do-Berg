@@ -8,9 +8,7 @@
   <a href="https://recomplauncher.com/dev/oficina-do-berg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/verified-light.svg"><img alt="Verified developer on RecompLauncher" src="https://recomplauncher.com/assets/press/verified-dark.svg" height="44"></picture></a>
 </p>
 </div>
----
-Welcome to **Oficina do Berg** — a small workshop for tools, experiments, open-source ideas, and the occasional native game port whenever something old deserves to run right on modern machines.
-If it saves time, fixes an annoyance, or brings back a classic, it probably lives here.
+
 <br/>
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:00b4d8&height=90&section=footer" alt="Footer Wave" />
