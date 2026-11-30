@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 70" width="680" height="70" role="img" aria-label="I write code so I don't have to click the same button twice.">
+  <defs>
+    <clipPath id="m"><rect x="0" y="6" width="680" height="42"/></clipPath>
+    <linearGradient id="r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4D4D8" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#D4D4D8" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#D4D4D8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D4D4D8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .q {
+        font-family: 'SF Pro Rounded', 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', Inter, system-ui, sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: -0.028em;
+        fill: #09090B;
+      }
+      .l {
+        opacity: 0;
+        animation: rise 500ms cubic-bezier(0.23, 1, 0.32, 1) 40ms forwards;
+      }
+      .s {
+        opacity: 0;
+        transform-origin: 340px 59px;
+        animation: draw 440ms cubic-bezier(0.23, 1, 0.32, 1) 110ms forwards;
+      }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(8px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes draw {
+        from { opacity: 0; transform: scaleX(0.3); }
+        to   { opacity: 1; transform: scaleX(1); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .l, .s { opacity: 1; animation: none; transform: none; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#m)">
+    <g class="l">
+      <text x="340" y="29" text-anchor="middle" dominant-baseline="central" class="q">I write code so I don&apos;t have to click the same button twice<tspan fill="#0891B2">.</tspan></text>
+    </g>
+  </g>
+  <rect x="165" y="58.5" width="350" height="1.2" rx="0.6" fill="url(#r)" class="s"/>
+</svg>
