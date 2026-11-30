@@ -17,7 +17,7 @@
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-tab-ports-dark.svg"><img src="./assets/coss-tab-ports-light.svg" width="96%" align="top" alt="Ports — Native desktop ports &amp; HD remasters"></picture></summary>
 <br/>
 
-<a href="https://github.com/Oficina-do-Berg/little-big-city-port-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-card-lbc-dark.svg"><img src="./assets/coss-card-lbc-light.svg" width="100%" alt="Little Big City — Native PC Port"></picture></a>
+<a href="https://github.com/Oficina-do-Berg/little-big-city-port-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-card-lbc-v2-dark.svg"><img src="./assets/coss-card-lbc-v2-light.svg" width="100%" alt="Little Big City — Native PC Port"></picture></a>
 
 </details>
 
