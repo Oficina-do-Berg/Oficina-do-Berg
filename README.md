@@ -15,7 +15,7 @@
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-btn-v3-ports-dark.svg"><img src="./assets/coss-btn-v3-ports-light.svg" height="42" align="absmiddle" alt="Ports"></picture></summary>
 <br/>
 
-<a href="https://github.com/Oficina-do-Berg/little-big-city-port-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-card-lbc-v2-dark.svg"><img src="./assets/coss-card-lbc-v2-light.svg" width="100%" alt="Little Big City — Native PC Port"></picture></a>
+<a href="https://github.com/Oficina-do-Berg/little-big-city-port-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-card-lbc-v3-dark.svg"><img src="./assets/coss-card-lbc-v3-light.svg" width="49%" alt="Little Big City — Native PC Port"></picture></a>&nbsp;<a href="https://github.com/Oficina-do-Berg/Bloxorz-Port"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coss-card-bloxorz-v1-dark.svg"><img src="./assets/coss-card-bloxorz-v1-light.svg" width="49%" alt="Bloxorz — Native PC Port"></picture></a>
 
 </details>
 <details>
